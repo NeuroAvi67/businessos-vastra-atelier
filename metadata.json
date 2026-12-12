@@ -1,0 +1,6 @@
+{
+  "name": "BUSINESSOS — Vastra Atelier",
+  "description": "Minimalist luxury fashion storefront, commerce operations, AI Product Studio, and controlled publishing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
